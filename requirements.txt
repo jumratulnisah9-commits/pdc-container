@@ -1,0 +1,4 @@
+flask>=3.0
+celery>=5.3
+redis>=5.0
+packaging
